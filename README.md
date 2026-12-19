@@ -23,11 +23,10 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[MongoDB Atlas Schema Validation](https://www.mongodb.com/atlas)**  
-  **Managed MongoDB with built-in JSON Schema validation.** Atlas provides the Validation tab in Data Explorer for managing collection schema rules using `$jsonSchema` or query operators . **Validation Action**: `error` rejects invalid documents; `warn` logs violations but allows inserts . **Validation Level**: `strict` applies rules to all inserts and updates; `moderate` only validates new documents and existing valid ones . Best for teams already on Atlas wanting database-native validation without a separate validation layer.
-
-- **[Great Expectations Cloud (GX Cloud)](https://greatexpectations.io/cloud)**  
-  **Managed data quality platform with a no-code collaborative portal.** **GX Cloud complements GX Core**—the open-source framework—by providing a UI for creating validation workflows . **GX Core is the world's most popular open-source data quality framework** with **12k GitHub stars and 4.3M weekly PyPI downloads** . Best for data teams wanting a managed portal alongside the open-source framework.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[MongoDB Atlas Schema Validation](https://www.mongodb.com/atlas)** | Managed MongoDB with built-in `$jsonSchema` and query-operator validation (`error`/`warn` actions, `strict`/`moderate` levels). | Flex starts at ~$0.011/hr ($8–$30/mo max); Dedicated M10 starts at ~$0.08/hr (~$57–$58/mo) | Free forever M0 tier: 512 MB storage, shared RAM/vCPU, no backups | ~$2.46B FY26 revenue (~$20B–$27B market cap) |
+| **[Great Expectations Cloud (GX Cloud)](https://greatexpectations.io/cloud)** | Managed data quality platform with a no-code collaborative portal complementing open-source GX Core. | Discontinued (formerly Team/Enterprise paid tiers; GX Core OSS is $0) | Discontinued (formerly Developer free tier: up to 5 Data Assets/mo, 3 users, unlimited Expectations/rows) | ~$6M–$10.4M est. revenue (~$267M+ Series B valuation) |
 
 ## Open-Source GitHub Projects
 
