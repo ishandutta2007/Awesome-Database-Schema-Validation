@@ -1,76 +1,99 @@
-# Awesome-Database-Schema-Validation
-# Awesome-Database-Schema-Validation
+![Awesome Database Schema Validation](assets/banner.svg)
 
-## Top Database Schema Validation Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" />
+  <img src="https://img.shields.io/badge/Updated-2026-blue.svg?style=flat-square" alt="Updated 2026" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on JSON Schema, Type-Safe Validators & Self-Hosted Data Quality Frameworks*  
-**Last updated: March 2026**
+# 🛡️ Awesome Database Schema Validation
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Database Schema Validation**. These tools help teams enforce data structure, types, and business rules across databases, APIs, and data pipelines—covering everything from JSON Schema validators and TypeScript-first runtime checkers to Python data quality frameworks and database-native validation engines.
+## 🌐 Top Database Schema Validation Ecosystem
 
-**Examples** include JSON Schema, Zod, Ajv, Pydantic, Joi, and Great Expectations (the category leaders).
+**Curated List of SaaS Platforms & Open-Source GitHub Projects**  
+*Focused on JSON Schema, Type-Safe Runtime Validators, Data Contracts & Self-Hosted Data Quality Frameworks*  
+**Last updated: 2026**
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted schema validation, open-source type checking, and community-driven data quality—ideal for teams seeking to avoid per-seat SaaS validation fees and maintain full control over their data contracts. The open-source landscape is genuinely mature: **Zod** dominates TypeScript validation with 44.7k stars and 475M weekly downloads , **Ajv** remains the JSON Schema standard for JavaScript with 14.8k stars , and **Pydantic** leads Python validation with 1.2B monthly downloads and 29.6k stars .
+This repository tracks the leading **SaaS platforms** and **open-source projects** for **Database Schema Validation**, **API payload validation**, and **data pipeline quality**. These tools help engineering and data teams enforce data structure, static/runtime types, and business rules across databases, APIs, and data warehouses—covering everything from JSON Schema validators and TypeScript-first runtime checkers to Python data quality frameworks and database-native validation engines.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+**Open-source emphasis**: The open-source landscape is mature and widely adopted for self-hosted schema validation, type checking, and community-driven data quality—ideal for teams seeking to avoid per-seat SaaS validation fees and maintain full control over their data contracts. **Zod** leads TypeScript validation, **Pydantic** leads Python validation, and **Ajv** remains the JSON Schema standard for JavaScript.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## SaaS/Hosted Platforms
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [⚠️ Disclaimer](#️-disclaimer)
+
+## 📊 Sector Overview & Market Dynamics
+
+The global **data quality and schema validation tools market** is valued at roughly **$2.9 billion to $3.5 billion in 2026** (up from ~$2.6B–$2.85B in 2025, growing at ~17.5% CAGR), driven by AI/LLM data readiness, cloud warehouse migrations, and regulatory compliance. The sector is **moderately fragmented** rather than winner-take-all: open-source libraries dominate runtime application validation by language ecosystem (Zod in TypeScript, Pydantic in Python, Ajv for JSON Schema), while enterprise data observability and database-native validation remain split across specialized SaaS vendors and cloud database providers.
+
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
 | **[MongoDB Atlas Schema Validation](https://www.mongodb.com/atlas)** | Managed MongoDB with built-in `$jsonSchema` and query-operator validation (`error`/`warn` actions, `strict`/`moderate` levels). | Flex starts at ~$0.011/hr ($8–$30/mo max); Dedicated M10 starts at ~$0.08/hr (~$57–$58/mo) | Free forever M0 tier: 512 MB storage, shared RAM/vCPU, no backups | ~$2.46B FY26 revenue (~$20B–$27B market cap) |
 | **[Great Expectations Cloud (GX Cloud)](https://greatexpectations.io/cloud)** | Managed data quality platform with a no-code collaborative portal complementing open-source GX Core. | Discontinued (formerly Team/Enterprise paid tiers; GX Core OSS is $0) | Discontinued (formerly Developer free tier: up to 5 Data Assets/mo, 3 users, unlimited Expectations/rows) | ~$6M–$10.4M est. revenue (~$267M+ Series B valuation) |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
-- **[Zod](https://github.com/colinhacks/zod)**  
-  **The dominant TypeScript-first schema validation library with static type inference.** **MIT licensed**, **44.7k GitHub stars and 475.5M weekly downloads** . **Zod 4** is stable and delivers faster runtime, slimmer bundles, and better `tsc` efficiency . **Type inference** means your TypeScript types derive directly from schemas—no duplication between validation and types. **Zod v4 closed most of the performance gap** that previously favored competitors . **Trade-off**: bundle size is **15+ KB** vs. Valibot's 1.4 KB—fine for most apps, less ideal for edge deployments . **Best for TypeScript projects wanting the ecosystem leader** with excellent developer experience and broad adoption.
+Sorted by GitHub stars (descending):
 
-- **[Ajv](https://github.com/ajv-validator/ajv)**  
-  **The JSON Schema validator for JavaScript with the fastest runtime performance.** **MIT licensed**, **14.8k GitHub stars and 394.3M weekly downloads** . **Supports JSON Schema draft-06, draft-07, 2019-09, and 2020-12** . **Compiles schemas to optimized JavaScript functions** for maximum speed. **Standalone mode** generates validation code without runtime dependency. **Trade-off**: JSON Schema is more verbose than Zod's TypeScript-native syntax—better for cross-language contracts than for TypeScript-only projects. **Best for validating JSON Schema contracts** across JavaScript/TypeScript services, especially when schemas are shared with Python or Java backends .
+- **[Zod](https://github.com/colinhacks/zod)** [![GitHub stars](https://img.shields.io/github/stars/colinhacks/zod?style=social&color=white)](https://github.com/colinhacks/zod/stargazers)  
+  **TypeScript-first schema validation with static type inference (MIT).** **Zod 4** delivers faster runtime, slimmer bundles, and better `tsc` efficiency. TypeScript types derive directly from schemas—no duplication between validation and types. Best for TypeScript projects wanting the ecosystem leader with broad framework integrations.
 
-- **[Pydantic](https://github.com/pydantic/pydantic)**  
-  **The most widely used Python data validation library.** **MIT licensed**, **29.6k GitHub stars and 1.2B monthly downloads** . **Builds validated Python models from annotated field types**—type hints become runtime validation. **Pydantic v2** delivers major performance improvements via Rust core. **Trade-off**: Python-only—not suitable for cross-language schema sharing. **Best for Python APIs, data pipelines, and settings management** where type hints should double as validation rules .
+- **[Pydantic](https://github.com/pydantic/pydantic)** [![GitHub stars](https://img.shields.io/github/stars/pydantic/pydantic?style=social&color=white)](https://github.com/pydantic/pydantic/stargazers)  
+  **The most widely used Python data validation library (MIT).** Builds validated Python models from annotated field types—type hints become runtime validation, powered by a Rust core in v2. Best for Python APIs, data pipelines, and settings management.
 
-- **[Joi](https://github.com/hapijs/joi)**  
-  **The mature JavaScript schema validation library with a rich API.** **BSD-3-Clause**, **21.2k GitHub stars and 34.6M weekly downloads** . **Object schema validation** with extensive built-in rules for strings, numbers, arrays, and objects. **Trade-off**: no static type inference—validation is runtime-only, so TypeScript types must be maintained separately. **Best for Node.js backends** wanting a battle-tested validator with comprehensive built-in rules, particularly in hapi.js ecosystems .
+- **[Yup](https://github.com/jquense/yup)** [![GitHub stars](https://img.shields.io/github/stars/jquense/yup?style=social&color=white)](https://github.com/jquense/yup/stargazers)  
+  **Schema builder for runtime value parsing and validation (MIT).** Widely used with Formik and React forms for expressive, chainable object and form validation. Best for existing Formik/React codebases.
 
-- **[Cerberus](https://github.com/pyeve/cerberus)**  
-  **Lightweight, extensible Python data validation.** **ISC licensed**, **3.3k GitHub stars** . **Schema-based validation** with a simple dictionary syntax: `Validator({'name': {'type': 'string'}})`. **Extensible** with custom rules and types. **Trade-off**: smaller community than Pydantic—fewer integrations and less active development. **Best for Python projects** wanting minimal, dependency-light validation without Pydantic's type-hint coupling .
+- **[Joi](https://github.com/hapijs/joi)** [![GitHub stars](https://img.shields.io/github/stars/hapijs/joi?style=social&color=white)](https://github.com/hapijs/joi/stargazers)  
+  **Mature JavaScript object schema validation library (BSD-3-Clause).** Provides an extensive, battle-tested API for strings, numbers, arrays, and complex object rules. Best for Node.js backends wanting comprehensive built-in validation rules.
 
-- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)**  
-  **The open-source data quality framework for pipelines and warehouses.** **Apache-2.0**, **12k GitHub stars and 4.3M weekly PyPI downloads** . **Expectations** are declarative assertions about data—**300+ built-in** covering schema, missingness, ranges, uniqueness, and distribution . **GX 1.0** (2025) was a ground-up rewrite with a new in-code API; the old `great_expectations init` CLI is gone . **Data Docs** generate HTML documentation of validation results over time. **Trade-off**: not a runtime schema validator—it validates data at rest and in motion, not API payloads. **Best for data teams wanting pipeline-level data quality** with historical reporting and checkpoint integration .
+- **[Ajv](https://github.com/ajv-validator/ajv)** [![GitHub stars](https://img.shields.io/github/stars/ajv-validator/ajv?style=social&color=white)](https://github.com/ajv-validator/ajv/stargazers)  
+  **The fastest JSON Schema validator for JavaScript (MIT).** Supports JSON Schema draft-06, draft-07, 2019-09, and 2020-12, compiling schemas into optimized JavaScript functions with standalone codegen support. Best for cross-language JSON Schema contracts.
 
-### Additional Strong Open-Source Options
+- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+  **Open-source Python data quality framework for pipelines and warehouses (Apache-2.0).** Uses declarative Expectations (300+ built-in) for schema, missingness, ranges, and distributions, with Data Docs for HTML reporting. Best for pipeline-level data quality at rest and in motion.
 
-- **Valibot** (MIT) — **Bundle-first TypeScript validator** at **1.4 KB** vs. Zod's 15+ KB. **7.7k GitHub stars and 1.4M weekly downloads**—fastest growing in the category . **Best for edge and bundle-sensitive TypeScript apps** where size matters more than ecosystem breadth .
-- **Yup** (MIT) — **Schema validation for Formik and React forms.** **23.6k GitHub stars and 5.1M weekly downloads**—strong but declining market share as Zod and Valibot gain ground . **Best for existing Formik codebases** where migration cost outweighs benefits.
-- **@feng/validate** (MIT) — **Cross-platform TypeScript validator for OpenAPI, AsyncAPI, and JSON Schema** documents. Supports draft-04 through 2020-12 with **inlined meta-schemas and no network I/O** . **Best for teams validating API specifications** rather than runtime payloads .
-- **SchemaStore** (Apache-2.0) — **Community-maintained catalog of JSON/YAML/TOML schemas** for editors and CI tools. **Used by VS Code, IntelliJ, and Neovim** for autocomplete and validation . **Best as a reference for schema distribution** rather than a validator itself .
+- **[Valibot](https://github.com/fabian-hiller/valibot)** [![GitHub stars](https://img.shields.io/github/stars/fabian-hiller/valibot?style=social&color=white)](https://github.com/fabian-hiller/valibot/stargazers)  
+  **Modular, bundle-first TypeScript schema library (MIT).** Tree-shakeable functional API (~1.4 KB core) designed for edge runtimes and bundle-sensitive TypeScript applications.
 
-**Frameworks for building custom systems**: Choose **Zod** for TypeScript-first runtime validation, **Ajv** for cross-language JSON Schema contracts, and **Pydantic** for Python APIs and pipelines. For pipeline-level data quality with historical reporting, **Great Expectations** provides Expectations, checkpoints, and Data Docs.
+- **[ArkType](https://github.com/arktypeio/arktype)** [![GitHub stars](https://img.shields.io/github/stars/arktypeio/arktype?style=social&color=white)](https://github.com/arktypeio/arktype/stargazers)  
+  **TypeScript's 1:1 validator with editor-native type syntax (MIT).** Parses TypeScript-like string definitions into optimized runtime validators with zero-overhead type inference.
 
-## How to Contribute
+- **[TypeBox](https://github.com/sinclairzx81/typebox)** [![GitHub stars](https://img.shields.io/github/stars/sinclairzx81/typebox?style=social&color=white)](https://github.com/sinclairzx81/typebox/stargazers)  
+  **JSON Schema Type Builder with static type resolution for TypeScript (MIT).** Produces standard JSON Schema objects that also infer static TypeScript types, pairing naturally with Ajv and Fastify.
+
+- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
+  **Statistical and schema data validation for Python DataFrames (MIT).** Validates pandas, Polars, Dask, and PySpark DataFrames with expressive column types, checks, and hypothesis testing.
+
+- **[Cerberus](https://github.com/pyeve/cerberus)** [![GitHub stars](https://img.shields.io/github/stars/pyeve/cerberus?style=social&color=white)](https://github.com/pyeve/cerberus/stargazers)  
+  **Lightweight, extensible Python data validation (ISC).** Dictionary-based schema syntax (`Validator({'name': {'type': 'string'}})`), ideal for minimal, dependency-light Python validation.
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Schema-Validation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Schema-Validation&type=date&legend=top-left)
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Schema validation tools process application data and API payloads; enforce proper input sanitization and **never trust validation alone for security**—schema checks prevent malformed data but not malicious intent.
-- **Tool choice depends on whether you need runtime payload validation or pipeline data quality.** **Zod is the TypeScript default** with 475M weekly downloads and type inference—but its 15+ KB bundle is heavy for edge deployments, where **Valibot at 1.4 KB** is the better pick . **Ajv is the JSON Schema standard** for cross-language contracts—its 394M weekly downloads reflect its role as the validator that Python and Java backends can share schemas with . **Pydantic is Python's type-hint validator** with 1.2B monthly downloads—but it's Python-only. **Great Expectations is not a runtime validator**—it checks data at rest and in motion, with Data Docs for historical reporting . **MongoDB Atlas validation is database-native**—`$jsonSchema` with `validationAction: error` rejects invalid documents at insert/update time . **Validate whether you need runtime payload validation (Zod, Ajv, Pydantic) or pipeline data quality (Great Expectations, Atlas)** before committing.
+- **Tool choice depends on whether you need runtime payload validation or pipeline data quality.** Use **Zod**, **Valibot**, **ArkType**, or **TypeBox** for TypeScript runtime validation; **Ajv** for cross-language JSON Schema contracts; **Pydantic** or **Cerberus** for Python APIs; and **Great Expectations**, **Pandera**, or **MongoDB Atlas** for pipeline and database-native data quality.
 
 ---
 
