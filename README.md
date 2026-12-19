@@ -86,6 +86,14 @@ Sorted by GitHub stars (descending):
 
 ⭐ Star the repo if you find it useful!
 
+## 💖 Support
+
+Thank you for checking out **Awesome Database Schema Validation**! If this curated list helped you or your team:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with fellow engineers and data practitioners
+- ☕ **Buy me a coffee / Sponsor** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007)
+
 ## 📈 Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Schema-Validation&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Schema-Validation&type=date&legend=top-left)
 
