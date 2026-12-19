@@ -1,7 +1,7 @@
 # Awesome-Database-Schema-Validation
 # Awesome-Database-Schema-Validation
 
-# Top Database Schema Validation Ecosystem
+## Top Database Schema Validation Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on JSON Schema, Type-Safe Validators & Self-Hosted Data Quality Frameworks*  
