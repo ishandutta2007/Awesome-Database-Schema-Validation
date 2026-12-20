@@ -42,39 +42,39 @@ The global **data quality and schema validation tools market** is valued at roug
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Zod](https://github.com/colinhacks/zod)** [![GitHub stars](https://img.shields.io/github/stars/colinhacks/zod?style=social&color=white)](https://github.com/colinhacks/zod/stargazers)  
+- **[Zod](https://github.com/colinhacks/zod)** [![GitHub_Stars](https://img.shields.io/github/stars/colinhacks/zod?style=social&color=white)](https://github.com/colinhacks/zod/stargazers)  
   **TypeScript-first schema validation with static type inference (MIT).** **Zod 4** delivers faster runtime, slimmer bundles, and better `tsc` efficiency. TypeScript types derive directly from schemas—no duplication between validation and types. Best for TypeScript projects wanting the ecosystem leader with broad framework integrations.
 
-- **[Pydantic](https://github.com/pydantic/pydantic)** [![GitHub stars](https://img.shields.io/github/stars/pydantic/pydantic?style=social&color=white)](https://github.com/pydantic/pydantic/stargazers)  
+- **[Pydantic](https://github.com/pydantic/pydantic)** [![GitHub_Stars](https://img.shields.io/github/stars/pydantic/pydantic?style=social&color=white)](https://github.com/pydantic/pydantic/stargazers)  
   **The most widely used Python data validation library (MIT).** Builds validated Python models from annotated field types—type hints become runtime validation, powered by a Rust core in v2. Best for Python APIs, data pipelines, and settings management.
 
-- **[Yup](https://github.com/jquense/yup)** [![GitHub stars](https://img.shields.io/github/stars/jquense/yup?style=social&color=white)](https://github.com/jquense/yup/stargazers)  
+- **[Yup](https://github.com/jquense/yup)** [![GitHub_Stars](https://img.shields.io/github/stars/jquense/yup?style=social&color=white)](https://github.com/jquense/yup/stargazers)  
   **Schema builder for runtime value parsing and validation (MIT).** Widely used with Formik and React forms for expressive, chainable object and form validation. Best for existing Formik/React codebases.
 
-- **[Joi](https://github.com/hapijs/joi)** [![GitHub stars](https://img.shields.io/github/stars/hapijs/joi?style=social&color=white)](https://github.com/hapijs/joi/stargazers)  
+- **[Joi](https://github.com/hapijs/joi)** [![GitHub_Stars](https://img.shields.io/github/stars/hapijs/joi?style=social&color=white)](https://github.com/hapijs/joi/stargazers)  
   **Mature JavaScript object schema validation library (BSD-3-Clause).** Provides an extensive, battle-tested API for strings, numbers, arrays, and complex object rules. Best for Node.js backends wanting comprehensive built-in validation rules.
 
-- **[Ajv](https://github.com/ajv-validator/ajv)** [![GitHub stars](https://img.shields.io/github/stars/ajv-validator/ajv?style=social&color=white)](https://github.com/ajv-validator/ajv/stargazers)  
+- **[Ajv](https://github.com/ajv-validator/ajv)** [![GitHub_Stars](https://img.shields.io/github/stars/ajv-validator/ajv?style=social&color=white)](https://github.com/ajv-validator/ajv/stargazers)  
   **The fastest JSON Schema validator for JavaScript (MIT).** Supports JSON Schema draft-06, draft-07, 2019-09, and 2020-12, compiling schemas into optimized JavaScript functions with standalone codegen support. Best for cross-language JSON Schema contracts.
 
-- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
+- **[Great Expectations (GX Core)](https://github.com/great-expectations/great_expectations)** [![GitHub_Stars](https://img.shields.io/github/stars/great-expectations/great_expectations?style=social&color=white)](https://github.com/great-expectations/great_expectations/stargazers)  
   **Open-source Python data quality framework for pipelines and warehouses (Apache-2.0).** Uses declarative Expectations (300+ built-in) for schema, missingness, ranges, and distributions, with Data Docs for HTML reporting. Best for pipeline-level data quality at rest and in motion.
 
-- **[Valibot](https://github.com/fabian-hiller/valibot)** [![GitHub stars](https://img.shields.io/github/stars/fabian-hiller/valibot?style=social&color=white)](https://github.com/fabian-hiller/valibot/stargazers)  
+- **[Valibot](https://github.com/fabian-hiller/valibot)** [![GitHub_Stars](https://img.shields.io/github/stars/fabian-hiller/valibot?style=social&color=white)](https://github.com/fabian-hiller/valibot/stargazers)  
   **Modular, bundle-first TypeScript schema library (MIT).** Tree-shakeable functional API (~1.4 KB core) designed for edge runtimes and bundle-sensitive TypeScript applications.
 
-- **[ArkType](https://github.com/arktypeio/arktype)** [![GitHub stars](https://img.shields.io/github/stars/arktypeio/arktype?style=social&color=white)](https://github.com/arktypeio/arktype/stargazers)  
+- **[ArkType](https://github.com/arktypeio/arktype)** [![GitHub_Stars](https://img.shields.io/github/stars/arktypeio/arktype?style=social&color=white)](https://github.com/arktypeio/arktype/stargazers)  
   **TypeScript's 1:1 validator with editor-native type syntax (MIT).** Parses TypeScript-like string definitions into optimized runtime validators with zero-overhead type inference.
 
-- **[TypeBox](https://github.com/sinclairzx81/typebox)** [![GitHub stars](https://img.shields.io/github/stars/sinclairzx81/typebox?style=social&color=white)](https://github.com/sinclairzx81/typebox/stargazers)  
+- **[TypeBox](https://github.com/sinclairzx81/typebox)** [![GitHub_Stars](https://img.shields.io/github/stars/sinclairzx81/typebox?style=social&color=white)](https://github.com/sinclairzx81/typebox/stargazers)  
   **JSON Schema Type Builder with static type resolution for TypeScript (MIT).** Produces standard JSON Schema objects that also infer static TypeScript types, pairing naturally with Ajv and Fastify.
 
-- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
+- **[Pandera](https://github.com/unionai-oss/pandera)** [![GitHub_Stars](https://img.shields.io/github/stars/unionai-oss/pandera?style=social&color=white)](https://github.com/unionai-oss/pandera/stargazers)  
   **Statistical and schema data validation for Python DataFrames (MIT).** Validates pandas, Polars, Dask, and PySpark DataFrames with expressive column types, checks, and hypothesis testing.
 
-- **[Cerberus](https://github.com/pyeve/cerberus)** [![GitHub stars](https://img.shields.io/github/stars/pyeve/cerberus?style=social&color=white)](https://github.com/pyeve/cerberus/stargazers)  
+- **[Cerberus](https://github.com/pyeve/cerberus)** [![GitHub_Stars](https://img.shields.io/github/stars/pyeve/cerberus?style=social&color=white)](https://github.com/pyeve/cerberus/stargazers)  
   **Lightweight, extensible Python data validation (ISC).** Dictionary-based schema syntax (`Validator({'name': {'type': 'string'}})`), ideal for minimal, dependency-light Python validation.
 
 ## 🤝 How to Contribute
